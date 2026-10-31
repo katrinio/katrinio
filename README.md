@@ -24,7 +24,6 @@ I enjoy building small tools that solve real problems.
 - **Postbox** — a self-hosted correspondence tracker · [repo](https://github.com/katrinio/postbox)
 - **Finpipe** — invoice and banking automation · [repo](https://github.com/katrinio/finpipe)
 - **roll** — a CLI for organizing a film photography archive · [repo](https://github.com/katrinio/roll)
-- **Træct** — a self-hosted weekly planning and review tool
 
 ---
 
