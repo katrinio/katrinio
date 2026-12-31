@@ -4,7 +4,7 @@
 
   ### Hi, I'm Katrin 👋
 
-  QA automation engineer by day. Python developer by habit.<br/>
+  Quality engineering, Python, and a soft spot for infrastructure<br/>
   I build test infrastructure at work and small automation tools in my spare time.<br/>
   Most of my projects begin as solutions to problems I run into.
 
@@ -18,25 +18,27 @@
 
 ### 🚀 Projects
 
-I enjoy building small tools that solve real problems.
+I build and self-host small tools that solve real problems.
 
+- **Roll** — a film photography catalog with contact sheets · [repo](https://github.com/katrinio/roll) · [Instagram](https://instagram.com/USERNAME)
+- **Postbox** — a correspondence tracker · [repo](https://github.com/katrinio/postbox)
 - **Echo** — a keyboard-first journaling app · [repo](https://github.com/katrinio/echo_)
-- **Postbox** — a self-hosted correspondence tracker · [repo](https://github.com/katrinio/postbox)
 - **Finpipe** — invoice and banking automation · [repo](https://github.com/katrinio/finpipe)
-- **roll** — a CLI for organizing a film photography archive · [repo](https://github.com/katrinio/roll)
+- **Hub Kit** — shared Python components for my applications · [repo](https://github.com/katrinio/hub-kit)
 
 ---
 
-### 🛠️ Built with
+### 🛠️ Stack & tooling
 
 <div>
   <img src="./icons/python-original.svg" title="Python" alt="Python" width="32" height="32"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="32" height="32"/>&nbsp;
   <img src="./icons/pytest-original.svg" title="Pytest" alt="Pytest" width="32" height="32"/>&nbsp;
   <img src="./icons/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="32" height="32"/>&nbsp;
   <img src="./icons/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="32" height="32"/>&nbsp;
   <img src="./icons/docker-plain.svg" title="Docker" alt="Docker" width="32" height="32"/>&nbsp;
   <img src="./icons/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="32" height="32"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/grafana/grafana-original.svg" title="Grafana" alt="Grafana" width="32" height="32"/>&nbsp;
+  <img src="https://avatars.githubusercontent.com/u/277417572?v=4" title="GitHub Actions" alt="GitHub Actions" width="32" height="32"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="32" height="32"/>&nbsp;
   <img src="./icons/git-original.svg" title="Git" alt="Git" width="32" height="32"/>&nbsp;
 </div>
@@ -46,6 +48,6 @@ I enjoy building small tools that solve real problems.
 ### 🔬 Currently working with
 
 - self-hosting and personal infrastructure
-- monitoring and observability
-- small web applications
+- application security and observability
+- shared Python libraries and CI/CD standards
 - simple interfaces for technical tools
