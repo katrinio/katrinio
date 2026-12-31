@@ -20,7 +20,7 @@
 
 I build and self-host small tools that solve real problems.
 
-- **Roll** — a film photography catalog with contact sheets · [repo](https://github.com/katrinio/roll) · [Instagram](https://instagram.com/USERNAME)
+- **Roll** — a film photography catalog with contact sheets · [repo](https://github.com/katrinio/roll) · [Instagram](https://instagram.com/roll.project)
 - **Postbox** — a correspondence tracker · [repo](https://github.com/katrinio/postbox)
 - **Echo** — a keyboard-first journaling app · [repo](https://github.com/katrinio/echo_)
 - **Finpipe** — invoice and banking automation · [repo](https://github.com/katrinio/finpipe)
